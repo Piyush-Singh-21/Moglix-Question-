@@ -1,3 +1,6 @@
+# Longest Valid Parentheses
+
+```java
 import java.util.ArrayDeque;
 import java.util.Deque;
 
@@ -22,3 +25,4 @@ class Solution {
         return best;
     }
 }
+```
